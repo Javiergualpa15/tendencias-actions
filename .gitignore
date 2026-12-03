@@ -1,0 +1,45 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Pytest
+.pytest_cache/
+
+# Cobertura de pruebas
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Empaquetado y distribución
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Herramientas de análisis
+.mypy_cache/
+.ruff_cache/
+
+# Editores de código
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de registro
+*.log
